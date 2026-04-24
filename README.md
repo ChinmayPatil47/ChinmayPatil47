@@ -7,4 +7,4 @@ I specialize in integrating Generative AI (LLMs, Image/Voice models) into enterp
 * 💻 Core Stack: **React.js, Node.js, AWS, PostgreSQL**
 * 🤖 AI Stack: **OpenAI (GPT-4, DALL-E), Gemini, FAL AI, ElevenLabs**
 * ⚡ Architecture: **System Design, Microservices, Massive Data Streaming**
-* 🔗 Let's connect on [LinkedIn](INSERT_YOUR_LINKEDIN_LINK_HERE)
+* 🔗 Let's connect on [LinkedIn](https://www.linkedin.com/in/chinmay-patil-74ab26195)
